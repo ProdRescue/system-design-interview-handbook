@@ -1,0 +1,13 @@
+flowchart LR
+    C[Client] --> E[Edge / CDN]
+    E --> LB[Load balancer]
+    LB --> RS[Redirect service]
+    RS --> RC[(Redis cache)]
+    RS --> KV[(Link store, partitioned by code)]
+    RS -. async click event .-> Q[[Event log]]
+    Q --> AN[Analytics consumers]
+
+    W[Client create] --> CS[Create service]
+    CS --> KG[Code generator]
+    CS --> KV
+    CS -- invalidate on delete --> RC

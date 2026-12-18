@@ -1,0 +1,21 @@
+sequenceDiagram
+    participant U as Author
+    participant P as Post service
+    participant D as Post store
+    participant Q as Fan-out queue
+    participant W as Fan-out worker
+    participant G as Follow graph
+    participant F as Feed cache
+
+    U->>P: POST /v1/posts
+    P->>D: store post
+    P-->>U: 201 post_id
+    P--)Q: post_created(post_id, author_id)
+    Q--)W: deliver event
+    W->>G: is author high-follower?
+    alt normal author
+        W->>G: list followers (paged)
+        W->>F: append post_id to each follower feed
+    else celebrity author
+        W->>F: append post_id to celebrity post list only
+    end

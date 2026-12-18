@@ -1,0 +1,13 @@
+flowchart LR
+    A[Author client] --> PS[Post service]
+    PS --> PDB[(Post store)]
+    PS --> Q[[Fan-out queue]]
+    Q --> FW[Fan-out workers]
+    FW --> G[(Follow graph: followers_by_followee)]
+    FW --> FC[(Feed cache per user)]
+
+    R[Reader client] --> FS[Feed service]
+    FS --> FC
+    FS --> PDB
+    FS --> CE[(Celebrity post lists)]
+    FS --> G2[(Follow graph: follows)]

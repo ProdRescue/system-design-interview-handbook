@@ -1,0 +1,24 @@
+sequenceDiagram
+    participant C as Client
+    participant A as Payment API
+    participant D as Ledger database
+    participant P as Processor
+
+    C->>A: POST /v1/payments, Idempotency-Key K
+    A->>D: insert K in_progress (unique constraint)
+    alt key already exists
+        D-->>A: existing record
+        A-->>C: stored response, or 409 if body differs, or 202 if still in progress
+    else new key
+        A->>D: insert payment status=processing
+        A->>P: authorize and capture (processor idempotency key = payment_id)
+        alt processor success
+            P-->>A: captured
+            A->>D: one transaction: ledger entries, payment captured, store response, key completed
+            A-->>C: 201 captured
+        else timeout, outcome unknown
+            P--xA: timeout
+            A->>D: keep payment processing
+            A-->>C: 202 processing
+        end
+    end

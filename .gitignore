@@ -1,0 +1,12 @@
+# Java build output
+capacity-estimation/calculator/out/
+*.class
+
+# Mermaid render output from local checks
+.mermaid-check/
+
+# Editors and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store

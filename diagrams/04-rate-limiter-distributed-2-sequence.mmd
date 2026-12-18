@@ -1,0 +1,18 @@
+sequenceDiagram
+    participant C as Client
+    participant G as Gateway limiter
+    participant L as Local state
+    participant R as Central store
+
+    C->>G: request
+    G->>L: token bucket check for key
+    alt allowed locally
+        L-->>G: allow
+        G-->>C: forward to backend
+    else local allowance exhausted
+        L-->>G: deny
+        G-->>C: 429 with Retry-After
+    end
+    Note over G,R: Every sync interval, gateways exchange usage with the central store and adjust local allowances
+    G--)R: report usage since last sync
+    R--)G: updated share of global limit

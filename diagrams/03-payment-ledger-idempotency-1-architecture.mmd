@@ -1,0 +1,11 @@
+flowchart LR
+    M[Merchant client] --> API[Payment API]
+    API --> DB[(Ledger database)]
+    API --> PSP[External payment processor]
+    PSP -. webhook .-> WH[Webhook handler]
+    WH --> DB
+    DB --> OB[(Outbox)]
+    OB --> BUS[[Event bus]]
+    BUS --> RC[Reconciliation job]
+    PSP --> RC
+    BUS --> NT[Merchant notifications]

@@ -1,0 +1,13 @@
+sequenceDiagram
+    participant U as Reader
+    participant S as Feed service
+    participant F as Feed cache
+    participant C as Celebrity lists
+    participant D as Post store
+
+    U->>S: GET /v1/feed
+    S->>F: read materialized feed entries
+    S->>C: read recent posts of followed celebrities
+    S->>S: merge by time, filter deleted, paginate
+    S->>D: hydrate post content for visible IDs
+    S-->>U: feed page
