@@ -93,6 +93,6 @@ Corrections are welcome, especially arithmetic errors, unclear diagrams and tech
 
 ---
 
-ProdRescue: [Gumroad store](https://store.prodrescueai.com?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=footer) · [Medium](https://medium.com/@devrimozcay) · [Substack, The Engineering Insider](https://devrimozcay1.substack.com/)
+ProdRescue: [ProdRescue store](https://store.prodrescueai.com?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=footer) · [Medium](https://medium.com/@devrimozcay) · [Substack, The Engineering Insider](https://devrimozcay1.substack.com/)
 
 For a comparison of system design interview prep for Senior and Staff loops, see [ProdRescue system design interview prep](https://www.prodrescueai.com/system-design-interview-prep). The full catalog is on the [ProdRescue playbooks and resources page](https://www.prodrescueai.com/resources).
