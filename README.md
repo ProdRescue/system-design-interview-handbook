@@ -71,17 +71,17 @@ java -cp out dev.prodrescue.capacity.Cli storage --records 6000000000 --bytes 50
 
 ## Going deeper
 
-This handbook works through four designs in depth. If you want a larger set to practise against, ProdRescue publishes [Staff System Design Interview Walkthroughs](https://devrimozcay.gumroad.com/l/qjlaki?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=going-deeper), which covers 20 designs with 200 follow-up answers, and the [Staff Engineer Interview Prep Bundle](https://devrimozcay.gumroad.com/l/oordy?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=going-deeper), which adds coding, behavioral and company-specific preparation for the whole loop.
+This handbook works through four designs in depth. If you want a larger set to practise against, ProdRescue publishes [Staff System Design Interview Walkthroughs](https://store.prodrescueai.com/l/qjlaki?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=going-deeper), which covers 20 designs with 200 follow-up answers, and the [Senior Interview Operating System](https://store.prodrescueai.com/l/oordy?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=going-deeper), which adds coding, behavioral and company-specific preparation for the whole loop.
 
 Related preparation covered by those materials:
 
-- Opening the round with a structure: [System Design Interview Prep Kit](https://devrimozcay.gumroad.com/l/ekqckb?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=related)
-- Practising under time pressure: [System Design Mock Interview Kit](https://devrimozcay.gumroad.com/l/mmxbl?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=related)
-- Defending decisions: [System Design Tradeoffs Casebook](https://devrimozcay.gumroad.com/l/jwtmh?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=related)
-- Failure questions: [Reliability and Failure Modes for System Design Interviews](https://devrimozcay.gumroad.com/l/reliability-failure-modes?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=related)
-- Decision records: [Architecture Decision Record Examples](https://devrimozcay.gumroad.com/l/qktrrh?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=related)
-- Backend deep dives: [Backend Interview Questions for Senior and Staff](https://devrimozcay.gumroad.com/l/epkgqy?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=related)
-- Free sample: [Free Senior Backend Engineer Starter Kit](https://devrimozcay.gumroad.com/l/fdiown?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=related)
+- Opening the round with a structure: [System Design Interview Prep Kit](https://store.prodrescueai.com/l/ekqckb?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=related)
+- Practising under time pressure: [System Design Mock Interview Kit](https://store.prodrescueai.com/l/mmxbl?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=related)
+- Defending decisions: [System Design Tradeoffs Casebook](https://store.prodrescueai.com/l/jwtmh?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=related)
+- Failure questions: [Reliability and Failure Modes for System Design Interviews](https://store.prodrescueai.com/l/reliability-failure-modes?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=related)
+- Decision records: [Architecture Decision Record Examples](https://store.prodrescueai.com/l/qktrrh?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=related)
+- Backend deep dives: [Backend Interview Questions for Senior and Staff](https://store.prodrescueai.com/l/epkgqy?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=related)
+- Free sample: [Free Senior Backend Engineer Starter Kit](https://store.prodrescueai.com/l/fdiown?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=related)
 
 ## Contributing
 
@@ -93,4 +93,6 @@ Corrections are welcome, especially arithmetic errors, unclear diagrams and tech
 
 ---
 
-ProdRescue: [Gumroad store](https://devrimozcay.gumroad.com?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=footer) · [Medium](https://medium.com/@devrimozcay) · [Substack, The Engineering Insider](https://devrimozcay1.substack.com/)
+ProdRescue: [Gumroad store](https://store.prodrescueai.com?utm_source=github&utm_medium=readme&utm_campaign=system-design-interview-handbook&utm_content=footer) · [Medium](https://medium.com/@devrimozcay) · [Substack, The Engineering Insider](https://devrimozcay1.substack.com/)
+
+For a comparison of system design interview prep for Senior and Staff loops, see [ProdRescue system design interview prep](https://www.prodrescueai.com/system-design-interview-prep). The full catalog is on the [ProdRescue playbooks and resources page](https://www.prodrescueai.com/resources).
